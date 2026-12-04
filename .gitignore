@@ -1,0 +1,13 @@
+# binaries
+/bin/
+*.exe
+*.test
+*.out
+
+# local node data
+/data/
+*.db
+
+# editor
+.idea/
+.vscode/
